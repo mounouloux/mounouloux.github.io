@@ -201,6 +201,7 @@ footer img{display:block;height:38px;width:auto}
 .shots figure{flex:none;min-width:0;width:min(62vw,270px);scroll-snap-align:center}
 .shots img{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 0 0 1px var(--trait),0 24px 50px rgba(0,0,0,.5)}
 .shots figcaption{margin-top:10px;font-size:14px;color:var(--brume)}
+.shots video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;border-radius:22px;box-shadow:0 0 0 1px var(--trait),0 24px 50px rgba(0,0,0,.5)}
 .row.tight{margin-top:14px}
 @media (min-width:980px){.shots-nav{display:none}}
 /* onglets d'aide et d'informations */
@@ -324,6 +325,15 @@ footer .legal{flex-basis:100%;display:flex;flex-wrap:wrap;gap:8px 22px}
       <figure><img src="img/capture-3.jpg" width="390" height="844" loading="lazy" alt="Le tutoriel indique le prochain achat : une foreuse à 60 dollars."><figcaption>Le prochain achat, toujours en vue.</figcaption></figure>
     </div>
     <div class="row tight shots-nav"><button class="btn ghost" id="shotPrev" type="button">Précédente</button><button class="btn ghost" id="shotNext" type="button">Suivante</button></div>
+  </div>
+  <div class="shots-wrap" id="videos">
+    <h3 class="rise">Cosmo Rush en vidéo.</h3>
+    <p class="lead">Trois films faits au studio : le voyage de la Lune jusqu'au trou noir, avec les robots gérants qui font tourner la colonie.</p>
+    <div class="shots" tabindex="0" role="group" aria-label="Vidéos de Cosmo Rush">
+      <figure><video controls playsinline preload="none" poster="videos/cosmo-rush-pub.jpg" width="1080" height="1920"><source src="videos/cosmo-rush-pub.mp4" type="video/mp4">Ton navigateur ne lit pas cette vidéo.</video><figcaption>Zéro pub forcée.</figcaption></figure>
+      <figure><video controls playsinline preload="none" poster="videos/cosmo-rush-v2.jpg" width="1080" height="1920"><source src="videos/cosmo-rush-v2.mp4" type="video/mp4">Ton navigateur ne lit pas cette vidéo.</video><figcaption>À travers la galaxie.</figcaption></figure>
+      <figure><video controls playsinline preload="none" poster="videos/cosmo-rush-v3.jpg" width="1080" height="1920"><source src="videos/cosmo-rush-v3.mp4" type="video/mp4">Ton navigateur ne lit pas cette vidéo.</video><figcaption>Jusqu'à une autre galaxie.</figcaption></figure>
+    </div>
   </div>
   <div class="colony" id="colonie">
     <div>
